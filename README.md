@@ -26,13 +26,13 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 
 ## 📫 Kết nối với tớ
 
-- GitHub: [@gnoudisme](https://github.com/gnoudisme)
-- Facebook: [gnoudisme.xhpt](https://facebook.com/gnoudisme.xhpt)
-- Reddit: [u/gnoudisme](https://reddit.com/u/gnoudisme)
-- Twitch: [gnoudisme](https://twitch.tv/gnoudisme)
-- TikTok: [@gnoudisme_](https://tiktok.com/@gnoudisme_)
+- GitHub: [@hngduongg](https://github.com/hngduongg)
+- Facebook: [hngduongg.xhpt](https://facebook.com/hngduongg.xhpt)
+- Codeberg: [hngduongg](https://reddit.com/u/gnoudisme)
+- Gitea: [hngduongg](https://gitea.com/hngduongg)
+- TikTok: [@hngduongg](https://tiktok.com/@hngduongg_)
 - Email: [gnoudismexhpt@gmail.com](mailto:gnoudismexhpt@gmail.com)
-- Bluesky: [gnoudisme.bsky.social](https://bsky.app/profile/gnoudisme.bsky.social)
+- SourceHut: [~/hngduongg](https://bsky.app/profile/gnoudisme.bsky.social)
 
 ---
 
