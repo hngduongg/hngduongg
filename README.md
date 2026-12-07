@@ -37,7 +37,8 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 - TikTok: [@hngduongg](https://tiktok.com/@hngduongg_)
 - Email: [gnoudismexhpt@gmail.com](mailto:gnoudismexhpt@gmail.com)
 - SourceHut: [hngduongg](https://sr.ht/~hngduongg)
-
+- Gitee:
+[hngduongg](https://gitee.com/hngduongg)
 ---
 
 *💡 Fun fact: tớ từng "nổ" là nạp 10 triệu vào OpenRouter nhưng thật ra chưa có tiền 😂*
