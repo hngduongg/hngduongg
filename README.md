@@ -28,11 +28,11 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 
 - GitHub: [@hngduongg](https://github.com/hngduongg)
 - Facebook: [hngduongg.xhpt](https://facebook.com/hngduongg.xhpt)
-- Codeberg: [hngduongg](https://reddit.com/u/gnoudisme)
+- Codeberg: [hngduongg](https://codeberg.org/hngduongg)
 - Gitea: [hngduongg](https://gitea.com/hngduongg)
 - TikTok: [@hngduongg](https://tiktok.com/@hngduongg_)
 - Email: [gnoudismexhpt@gmail.com](mailto:gnoudismexhpt@gmail.com)
-- SourceHut: [~/hngduongg](https://bsky.app/profile/gnoudisme.bsky.social)
+- SourceHut: [hngduongg](https://sr.ht/~hngduongg)
 
 ---
 
