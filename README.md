@@ -20,7 +20,7 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 
 ## 🛠️ Tech tớ muốn học
 
-**Backend:** Python · Go · NodeJS
+**Backend:** Python · Go · Rust · NodeJS 
 **Frontend:** React · TypeScript · TailwindCSS
 **Khác:** Docker · Tailscale · n8n · GitHub Actions
 
@@ -39,6 +39,10 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 - SourceHut: [hngduongg](https://sr.ht/~hngduongg)
 - Gitee:
 [hngduongg](https://gitee.com/hngduongg)
+- Instagram:
+[hngduongg_](https://instagram.com/hngduongg_
+- Threads:
+[hngduongg_](https://threads.com/@hngduongg_
 ---
 
 *💡 Fun fact: tớ từng "nổ" là nạp 10 triệu vào OpenRouter nhưng thật ra chưa có tiền 😂*
