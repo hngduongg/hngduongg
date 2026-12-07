@@ -42,9 +42,9 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 - Gitee:
 [hngduongg](https://gitee.com/hngduongg)
 - Instagram:
-[hngduongg](https://instagram.com/hngduongg_)
+[hngduongg_](https://instagram.com/hngduongg_)
 - Threads:
-[hngduongg](https://threads.com/@hngduongg_)
+[hngduongg_](https://threads.com/@hngduongg_)
 ---
 
 *💡 Fun fact: tớ từng "nổ" là nạp 10 triệu vào OpenRouter nhưng thật ra chưa có tiền 😂*
