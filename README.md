@@ -29,6 +29,8 @@ Tập trung vào **an ninh mạng** và **hệ thống phân tán** — thích t
 - daily.dev: [hngduongg](https://daily.dev/hngduongg)
 - dev community:
 [hngduongg](https://dev.to/hngduongg)
+- Linkedin:
+[hngduongg](https://linkedin.com/hngduongg)
 - Facebook: [hngduongg.xhpt](https://facebook.com/hngduongg.xhpt)
 - Codeberg: [hngduongg](https://codeberg.org/hngduongg)
 - Gitea: [hngduongg](https://gitea.com/hngduongg)
